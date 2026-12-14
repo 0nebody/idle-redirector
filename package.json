@@ -1,6 +1,6 @@
 {
     "name": "idle-redirector",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "A JupyterLab extension to redirect idle JupyterHub users to the JupyterHub server home.",
     "keywords": [
         "jupyter",
